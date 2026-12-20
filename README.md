@@ -296,10 +296,6 @@ My professional resume is available through the Resume section of my portfolio w
 ---
 
 <p align="center">
-  ⭐ If you find this project useful, please consider giving it a ⭐ Star.
-</p>
-
-<p align="center">
 ⭐ If you find this project useful, please consider giving it a Star. 
 &nbsp;&nbsp; | &nbsp;&nbsp;
 Made with ❤️ by <strong>Sohan Kumar</strong>
