@@ -163,23 +163,79 @@ I believe in learning through practical projects, technical exploration and cont
 
 ---
 
-<h2>⚙️ Technologies Used to Build This Website</h2><table>
-  <thead>
-    <tr>
-      <th align="left">Technology</th>
-      <th align="left">Purpose</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>HTML5</td><td>Website structure</td></tr>
-    <tr><td>CSS3</td><td>Styling and responsive layout</td></tr>
-    <tr><td>JavaScript</td><td>Interactive functionality</td></tr>
-    <tr><td>Git</td><td>Version control</td></tr>
-    <tr><td>GitHub</td><td>Repository and source-code hosting</td></tr>
-    <tr><td>GitHub Pages</td><td>Website deployment</td></tr>
-  </tbody>
+<h2>⚙️ Technologies Used to Build This Website</h2>
+
+<table width="100%">
+<tr>
+<td width="60%" valign="top">
+
+<h3>💻 Technology Stack</h3>
+
+<table width="100%">
+<tr>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>HTML5</td>
+<td>Website structure</td>
+</tr>
+<tr>
+<td>CSS3</td>
+<td>Styling and responsive layout</td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td>Interactive functionality</td>
+</tr>
+<tr>
+<td>Git</td>
+<td>Version control</td>
+</tr>
+<tr>
+<td>GitHub</td>
+<td>Repository and source-code hosting</td>
+</tr>
+<tr>
+<td>GitHub Pages</td>
+<td>Website deployment</td>
+</tr>
 </table>
 
+</td>
+<td width="40%" valign="top" align="center">
+
+<h3>⚙️ Development Workflow</h3>
+
+<p>
+<strong>01 · PLAN</strong><br>
+Define the project structure
+</p>
+
+⬇️
+
+<p>
+<strong>02 · DEVELOP</strong><br>
+Build using HTML, CSS and JavaScript
+</p>
+
+⬇️
+
+<p>
+<strong>03 · TEST</strong><br>
+Check functionality and responsiveness
+</p>
+
+⬇️
+
+<p>
+<strong>04 · DEPLOY</strong><br>
+Publish using GitHub Pages
+</p>
+
+</td>
+</tr>
+</table>
 ---
 
 <h2>📁 Project Structure</h2><pre>
