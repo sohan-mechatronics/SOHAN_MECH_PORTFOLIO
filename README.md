@@ -217,3 +217,17 @@ My professional resume is available through the Resume section of my portfolio w
 </p><p>
   <strong>LinkedIn</strong><br/>
   <a href="https://linkedin.com/in/sohan-kumar-eng">linkedin.com/in/sohan-k
+
+  <h3 align="center">📱 Scan & Connect</h3>
+
+<p align="center">
+  <img src="Assets/github-qr.png" alt="GitHub Profile QR Code" width="150">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="Assets/linkedin-qr.png" alt="LinkedIn Profile QR Code" width="150">
+</p>
+
+<p align="center">
+  <strong>GitHub Profile</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>LinkedIn Profile</strong>
+</p>
