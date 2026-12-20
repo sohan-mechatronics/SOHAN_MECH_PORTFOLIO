@@ -87,9 +87,7 @@ I believe in learning through practical projects, technical exploration and cont
     <td align="center" width="20%">
       <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks">
     </td>
-    <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=for-the-badge&amp;logo=autodesk&amp;logoColor=white" alt="Fusion 360">
-    </td>
+    
     <td align="center" width="20%">
       <img src="https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge" alt="Proteus">
     </td>
