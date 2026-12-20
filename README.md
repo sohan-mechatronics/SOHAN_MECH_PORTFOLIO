@@ -2,6 +2,8 @@
   <img src="assets/github-learning-journey.jpg" alt="My GitHub Learning Journey" width="100%">
 </p>
 
+---
+
 <hr>
 
 <h1 align="center">🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO</h1>
