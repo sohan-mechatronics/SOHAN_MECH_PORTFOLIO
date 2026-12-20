@@ -211,23 +211,42 @@ My professional resume is available through the Resume section of my portfolio w
 
 ---
 
-<h2>🔗 Connect With Me</h2><p>
-  <strong>GitHub</strong><br/>
-  <a href="https://github.com/sohan-mechatronics">github.com/sohan-mechatronics</a>
-</p><p>
-  <strong>LinkedIn</strong><br/>
-  <a href="https://linkedin.com/in/sohan-kumar-eng">linkedin.com/in/sohan-k
-
-  <h3 align="center">📱 Scan & Connect</h3>
+## 🌐 Connect With Me
 
 <p align="center">
-  <img src="Assets/github-qr.png" alt="GitHub Profile QR Code" width="150">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="Assets/linkedin-qr.png" alt="LinkedIn Profile QR Code" width="150">
+<b>📲 Scan any QR code to explore my work and connect with me.</b>
 </p>
 
-<p align="center">
-  <strong>GitHub Profile</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <strong>LinkedIn Profile</strong>
-</p>
+<table align="center">
+<tr>
+
+<td align="center">
+<a href="https://github.com/sohan-mechatronics">
+<img src="assets/github-qr.png" width="150" alt="GitHub QR"><br>
+<b>GitHub</b>
+</a>
+</td>
+
+<td width="40"></td>
+
+<td align="center">
+<a href="https://www.linkedin.com/in/sohan-kumar-eng">
+<img src="assets/linkedin-qr.png" width="150" alt="LinkedIn QR"><br>
+<b>LinkedIn</b>
+</a>
+</td>
+
+<td width="40"></td>
+
+<td align="center">
+</a>
+</td>
+
+</tr>
+</table>
+
+---
+
+⭐ **If you find this project useful, please consider giving it a ⭐ Star.**
+
+Made with ❤️ by **Sohan Kumar**
