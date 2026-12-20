@@ -300,20 +300,7 @@ My professional resume is available through the Resume section of my portfolio w
 </p>
 
 <p align="center">
-  <strong>Made with ❤️ by Sohan Kumar</strong>
+⭐ If you find this project useful, please consider giving it a Star. 
+&nbsp;&nbsp; | &nbsp;&nbsp;
+Made with ❤️ by <strong>Sohan Kumar</strong>
 </p>
-
-<p align="center">
-  Building Skills • Creating Impact • Engineering the Future
-</p>
-
-<table width="100%">
-  <tr>
-    <td align="left" width="50%">
-      ⭐ Star this project
-    </td>
-    <td align="right" width="50%">
-      🚀 Keep Building
-    </td>
-  </tr>
-</table>
