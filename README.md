@@ -62,85 +62,25 @@ I believe in learning through practical projects, technical exploration and cont
 
 ---
 
-<h2>🛠️ Technologies &amp; Tools</h2>
+## 🛠️ Technologies & Tools
 
-<h3>💻 Programming and Development</h3>
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://www.python.org/" target="_blank">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-</a>
-</td>
-</tr>
-</table>
+### 💻 Programming and Development
 
-<h3>⚙️ Engineering and Design</h3>
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-<a href="https://www.mathworks.com/products/matlab.html" target="_blank">
-<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&amp;logo=mathworks&amp;logoColor=white" alt="MATLAB">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://www.solidworks.com/" target="_blank">
-<img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://www.labcenter.com/" target="_blank">
-<img src="https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge" alt="Proteus">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://www.arduino.cc/en/software/" target="_blank">
-<img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino IDE">
-</a>
-</td>
-</tr>
-</table>
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) | [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS) | [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) |
 
-<h3>🔧 Development Tools</h3>
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-<a href="https://code.visualstudio.com/" target="_blank">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://github.com/" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://desktop.github.com/" target="_blank">
-<img src="https://img.shields.io/badge/GitHub_Desktop-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Desktop">
-</a>
-</td>
-</tr>
-</table>
+### ⚙️ Engineering and Design
+
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| [![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)](https://www.mathworks.com/products/matlab.html) | [![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white)](https://www.solidworks.com/) | [![Proteus](https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge)](https://www.labcenter.com/) | [![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/en/software/) |
+
+### 🔧 Development Tools
+
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/) | [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) | [![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-181717?style=for-the-badge&logo=github&logoColor=white)](https://desktop.github.com/) |
 
 ---
 
