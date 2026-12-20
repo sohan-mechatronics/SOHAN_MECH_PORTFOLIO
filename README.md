@@ -81,17 +81,16 @@ I believe in learning through practical projects, technical exploration and cont
   </tr>
 </table><h3>⚙️ Engineering and Design</h3><table width="100%">
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&amp;logo=mathworks&amp;logoColor=white" alt="MATLAB">
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks">
     </td>
-    
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge" alt="Proteus">
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino IDE">
     </td>
   </tr>
