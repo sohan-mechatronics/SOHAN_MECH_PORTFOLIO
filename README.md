@@ -232,7 +232,7 @@ My professional resume is available through the Resume section of my portfolio w
     <td align="center">
       <img src="Assets/portfolio-qr.png" width="150" alt="Portfolio QR Code">
       <br>
-      <a href="https://sohan-mechatronics.github.io/Sohan-Mechatronics-Portfolio/">Portfolio</a>
+      <a href="https://sohan-mechatronics.github.io/SOHAN_MECH_PORTFOLIO/">Portfolio</a>
     </td>
   </tr>
 </table>
