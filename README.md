@@ -1,10 +1,14 @@
-🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO
+<h1 align="center">🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO</h1>
 
-<p align="left">
+<p align="center">
   <strong>Electrical Engineering • Mechatronics Engineering • Robotics • Industrial Automation</strong>
-</p><p align="left">
+</p>
+
+<p align="center">
   <em>Building Skills. Creating Impact. Engineering the Future.</em>
 </p>
+
+---
 
 ---
 
