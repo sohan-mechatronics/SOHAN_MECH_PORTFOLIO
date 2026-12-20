@@ -65,50 +65,74 @@ I believe in learning through practical projects, technical exploration and cont
 🛠️ Technologies & Tools
 
 <h3>💻 Programming and Development</h3><table width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-    </td>
-  </tr>
+<tr>
+<td align="center" width="25%">
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://www.python.org/">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+</a>
+</td>
+</tr>
 </table><h3>⚙️ Engineering and Design</h3><table width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&amp;logo=mathworks&amp;logoColor=white" alt="MATLAB">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge" alt="Proteus">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino IDE">
-    </td>
-  </tr>
+<tr>
+<td align="center" width="25%">
+<a href="https://www.mathworks.com/products/matlab.html">
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&amp;logo=mathworks&amp;logoColor=white" alt="MATLAB">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://www.solidworks.com/">
+<img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://www.labcenter.com/">
+<img src="https://img.shields.io/badge/Proteus-008CBA?style=for-the-badge" alt="Proteus">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://www.arduino.cc/en/software/">
+<img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino IDE">
+</a>
+</td>
+</tr>
 </table><h3>🔧 Development Tools</h3><table width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/GitHub_Desktop-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Desktop">
-    </td>
-  </tr>
+<tr>
+<td align="center" width="25%">
+<a href="https://code.visualstudio.com/">
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://git-scm.com/">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://github.com/">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://desktop.github.com/">
+<img src="https://img.shields.io/badge/GitHub_Desktop-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Desktop">
+</a>
+</td>
+</tr>
 </table>
 
 ---
