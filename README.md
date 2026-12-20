@@ -1,112 +1,101 @@
-🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO
+Nahi🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO
 
-Electrical Engineering • Mechatronics Engineering • Robotics • Industrial Automation
+<p align="left">
+  <strong>Electrical Engineering • Mechatronics Engineering • Robotics • Industrial Automation</strong>
+</p><p align="left">
+  <em>Building Skills. Creating Impact. Engineering the Future.</em>
+</p>---
 
-Building Skills. Creating Impact. Engineering the Future.
-
----
-
-👨‍💻 Portfolio Overview
-
+<h2>👨‍💻 Portfolio Overview</h2><p>
 Welcome to my personal engineering portfolio!
-
+</p><p>
 This portfolio showcases my academic journey from Electrical Engineering to Mechatronics Engineering, along with my technical interests, engineering projects, practical learning and professional development.
-
+</p><p>
 My goal is to connect mechanical, electrical and digital technologies to develop intelligent engineering solutions.
+</p>---
 
-🙋‍♂️ About Me
-
-Hi, I'm Sohan Kumar, an aspiring Mechatronics Engineer pursuing a Bachelor of Engineering (B.E.) in Mechatronics Engineering at Chandigarh University, Mohali, Punjab.
-
-I completed my Diploma in Electrical Engineering from Government Polytechnic, Katihar, Bihar.
-
+<h2>🙋‍♂️ About Me</h2><p>
+Hi, I'm <strong>Sohan Kumar</strong>, an aspiring Mechatronics Engineer pursuing a Bachelor of Engineering (B.E.) in Mechatronics Engineering at <strong>Chandigarh University, Mohali, Punjab</strong>.
+</p><p>
+I completed my Diploma in Electrical Engineering from <strong>Government Polytechnic, Katihar, Bihar</strong>.
+</p><p>
 I am passionate about Robotics, Industrial Automation, Embedded Systems, Control Engineering, Artificial Intelligence and Smart Manufacturing.
-
+</p><p>
 I believe in learning through practical projects, technical exploration and continuous skill development.
+</p>---
 
-🎓 Education
+<h2>🎓 Education</h2><h3>🏛 Bachelor of Engineering (B.E.) – Mechatronics Engineering</h3><p><strong>Chandigarh University, Mohali, Punjab</strong></p><ul>
+  <li><strong>Duration:</strong> 2025 – 2028</li>
+  <li><strong>Programme:</strong> Lateral Entry</li>
+  <li><strong>Focus Areas:</strong> Robotics, Automation, Control Engineering and Intelligent Systems.</li>
+</ul><h3>⚡ Diploma in Electrical Engineering</h3><p><strong>Government Polytechnic, Katihar, Bihar</strong></p><ul>
+  <li><strong>Duration:</strong> 2022 – 2025</li>
+  <li><strong>Percentage:</strong> 72.08%</li>
+  <li><strong>Foundation:</strong> Electrical Machines, Power Systems, Sensors and Industrial Automation.</li>
+</ul><h3>🏫 Matriculation (10th)</h3><ul>
+  <li><strong>Year:</strong> 2018</li>
+  <li><strong>Percentage:</strong> 60%</li>
+</ul>---
 
-Bachelor of Engineering (B.E.) – Mechatronics Engineering
+<h2>🎯 Areas of Interest</h2><ul>
+  <li>Robotics and Autonomous Systems</li>
+  <li>PLC and SCADA</li>
+  <li>Industrial Automation</li>
+  <li>Embedded Systems and IoT</li>
+  <li>Artificial Intelligence</li>
+  <li>Electric Vehicles (EVs)</li>
+  <li>Control Engineering</li>
+  <li>Smart Manufacturing</li>
+</ul>---
 
-Chandigarh University, Mohali, Punjab
+<h2>🛠️ Technologies &amp; Tools</h2><h3>💻 Programming and Development</h3><p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
+</p><h3>⚙️ Engineering and Design</h3><p>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&amp;logo=mathworks&amp;logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=flat-square&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks"/>
+  <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="Fusion 360"/>
+  <img src="https://img.shields.io/badge/Proteus-006699?style=flat-square" alt="Proteus"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino IDE"/>
+</p><h3>🔧 Development Tools</h3><p>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Desktop"/>
+</p>---
 
-- 2025 – 2028
-- Lateral Entry Programme
-- Focus Areas: Robotics, Automation, Control Engineering and Intelligent Systems.
+<h2>🚀 Portfolio Features</h2><ul>
+  <li>Professional Home and Profile sections</li>
+  <li>Education and academic journey</li>
+  <li>Technical skills showcase</li>
+  <li>Engineering projects</li>
+  <li>Engineering Knowledge Atlas</li>
+  <li>Resume access</li>
+  <li>Contact and professional links</li>
+  <li>Responsive website layout</li>
+  <li>Interactive navigation and user interface</li>
+</ul>---
 
-Diploma in Electrical Engineering
+<h2>⚙️ Technologies Used to Build This Website</h2><table>
+  <thead>
+    <tr>
+      <th align="left">Technology</th>
+      <th align="left">Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>HTML5</td><td>Website structure</td></tr>
+    <tr><td>CSS3</td><td>Styling and responsive layout</td></tr>
+    <tr><td>JavaScript</td><td>Interactive functionality</td></tr>
+    <tr><td>Git</td><td>Version control</td></tr>
+    <tr><td>GitHub</td><td>Repository and source-code hosting</td></tr>
+    <tr><td>GitHub Pages</td><td>Website deployment</td></tr>
+  </tbody>
+</table>---
 
-Government Polytechnic, Katihar, Bihar
-
-- 2022 – 2025
-- Percentage: 72.08%
-- Foundation in Electrical Machines, Power Systems, Sensors and Industrial Automation.
-
-Matriculation (10th)
-
-2018
-
-- Percentage: 60%
-
-🎯 Areas of Interest
-
-- Robotics and Autonomous Systems
-- PLC and SCADA
-- Industrial Automation
-- Embedded Systems and IoT
-- Artificial Intelligence
-- Electric Vehicles (EVs)
-- Control Engineering
-- Smart Manufacturing
-
-🛠️ Technologies & Tools
-
-Programming and Development
-
-- HTML5
-- CSS3
-- JavaScript
-- Python
-
-Engineering and Design
-
-- MATLAB and Simulink
-- SolidWorks
-- Fusion 360
-- Proteus
-- Arduino IDE
-
-Development Tools
-
-- Visual Studio Code
-- Git
-- GitHub
-- GitHub Desktop
-
-🚀 Portfolio Features
-
-- Professional Home and Profile sections
-- Education and academic journey
-- Technical skills showcase
-- Engineering projects
-- Knowledge Atlas
-- Resume access
-- Contact and professional links
-- Responsive website layout
-- Interactive navigation and user interface
-
-⚙️ Technologies Used to Build This Website
-
-Technology| Purpose
-HTML5| Website structure
-CSS3| Styling and responsive layout
-JavaScript| Interactive functionality
-Git| Version control
-GitHub| Repository and source-code hosting
-GitHub Pages| Website deployment
-
-📁 Project Structure
-
+<h2>📁 Project Structure</h2><pre>
 SOHAN_MECH_PORTFOLIO/
 │
 ├── index.html
@@ -117,51 +106,21 @@ SOHAN_MECH_PORTFOLIO/
 └── Assets/
     ├── Images and Logos
     └── Documents and Other Resources
+</pre>---
 
-🌍 Live Website
+<h2>🌍 Live Website</h2><p>Explore my engineering portfolio:</p><p>
+  <a href="https://sohan-mechatronics.github.io/SOHAN_MECH_PORTFOLIO/">
+    <strong>🚀 Visit My Engineering Portfolio</strong>
+  </a>
+</p>---
 
-Explore my engineering portfolio:
-
-"Visit My Portfolio" (https://sohan-mechatronics.github.io/SOHAN_MECH_PORTFOLIO/)
-
-📄 Resume
-
+<h2>📄 Resume</h2><p>
 My professional resume is available through the Resume section of my portfolio website.
+</p>---
 
-🔗 Connect With Me
-
-GitHub
-
-https://github.com/sohan-mechatronics
-
-LinkedIn
-
-https://linkedin.com/in/sohan-kumar-eng
-
-Portfolio Website
-
-https://sohan-mechatronics.github.io/SOHAN_MECH_PORTFOLIO/
-
-📱 Connect Through QR Codes
-
-Scan the QR codes to explore my professional profiles and engineering portfolio.
-
-- GitHub Profile
-- LinkedIn Profile
-- Portfolio Website
-
-QR code images will be added after generating and verifying the updated links.
-
----
-
-🎯 Career Goals
-
-I aim to build a career in Mechatronics Engineering, Robotics, Industrial Automation and Smart Engineering Systems while continuously developing practical, technical and research-oriented skills.
-
----
-
-⭐ If you find my work useful, consider giving this repository a star!
-
-Made with ❤️ by Sohan Kumar
-
-Building Skills. Creating Impact. Engineering the Future.
+<h2>🔗 Connect With Me</h2><p>
+  <strong>GitHub</strong><br/>
+  <a href="https://github.com/sohan-mechatronics">github.com/sohan-mechatronics</a>
+</p><p>
+  <strong>LinkedIn</strong><br/>
+  <a href="https://linkedin.com/in/sohan-kumar-eng">linkedin.com/in/sohan-k
