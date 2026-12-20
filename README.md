@@ -1,10 +1,12 @@
-Nahi🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO
+🌐 SOHAN KUMAR | ENGINEERING PORTFOLIO
 
 <p align="left">
   <strong>Electrical Engineering • Mechatronics Engineering • Robotics • Industrial Automation</strong>
 </p><p align="left">
   <em>Building Skills. Creating Impact. Engineering the Future.</em>
-</p>---
+</p>
+
+---
 
 <h2>👨‍💻 Portfolio Overview</h2><p>
 Welcome to my personal engineering portfolio!
@@ -12,7 +14,9 @@ Welcome to my personal engineering portfolio!
 This portfolio showcases my academic journey from Electrical Engineering to Mechatronics Engineering, along with my technical interests, engineering projects, practical learning and professional development.
 </p><p>
 My goal is to connect mechanical, electrical and digital technologies to develop intelligent engineering solutions.
-</p>---
+</p>
+
+---
 
 <h2>🙋‍♂️ About Me</h2><p>
 Hi, I'm <strong>Sohan Kumar</strong>, an aspiring Mechatronics Engineer pursuing a Bachelor of Engineering (B.E.) in Mechatronics Engineering at <strong>Chandigarh University, Mohali, Punjab</strong>.
@@ -22,7 +26,9 @@ I completed my Diploma in Electrical Engineering from <strong>Government Polytec
 I am passionate about Robotics, Industrial Automation, Embedded Systems, Control Engineering, Artificial Intelligence and Smart Manufacturing.
 </p><p>
 I believe in learning through practical projects, technical exploration and continuous skill development.
-</p>---
+</p>
+
+---
 
 <h2>🎓 Education</h2><h3>🏛 Bachelor of Engineering (B.E.) – Mechatronics Engineering</h3><p><strong>Chandigarh University, Mohali, Punjab</strong></p><ul>
   <li><strong>Duration:</strong> 2025 – 2028</li>
@@ -35,7 +41,9 @@ I believe in learning through practical projects, technical exploration and cont
 </ul><h3>🏫 Matriculation (10th)</h3><ul>
   <li><strong>Year:</strong> 2018</li>
   <li><strong>Percentage:</strong> 60%</li>
-</ul>---
+</ul>
+
+---
 
 <h2>🎯 Areas of Interest</h2><ul>
   <li>Robotics and Autonomous Systems</li>
@@ -46,7 +54,9 @@ I believe in learning through practical projects, technical exploration and cont
   <li>Electric Vehicles (EVs)</li>
   <li>Control Engineering</li>
   <li>Smart Manufacturing</li>
-</ul>---
+</ul>
+
+---
 
 <h2>🛠️ Technologies &amp; Tools</h2><h3>💻 Programming and Development</h3><p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/>
@@ -64,7 +74,9 @@ I believe in learning through practical projects, technical exploration and cont
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub Desktop"/>
-</p>---
+</p>
+
+---
 
 <h2>🚀 Portfolio Features</h2><ul>
   <li>Professional Home and Profile sections</li>
@@ -76,7 +88,9 @@ I believe in learning through practical projects, technical exploration and cont
   <li>Contact and professional links</li>
   <li>Responsive website layout</li>
   <li>Interactive navigation and user interface</li>
-</ul>---
+</ul>
+
+---
 
 <h2>⚙️ Technologies Used to Build This Website</h2><table>
   <thead>
@@ -93,7 +107,9 @@ I believe in learning through practical projects, technical exploration and cont
     <tr><td>GitHub</td><td>Repository and source-code hosting</td></tr>
     <tr><td>GitHub Pages</td><td>Website deployment</td></tr>
   </tbody>
-</table>---
+</table>
+
+---
 
 <h2>📁 Project Structure</h2><pre>
 SOHAN_MECH_PORTFOLIO/
@@ -106,17 +122,23 @@ SOHAN_MECH_PORTFOLIO/
 └── Assets/
     ├── Images and Logos
     └── Documents and Other Resources
-</pre>---
+</pre>
+
+---
 
 <h2>🌍 Live Website</h2><p>Explore my engineering portfolio:</p><p>
   <a href="https://sohan-mechatronics.github.io/SOHAN_MECH_PORTFOLIO/">
     <strong>🚀 Visit My Engineering Portfolio</strong>
   </a>
-</p>---
+</p>
+
+---
 
 <h2>📄 Resume</h2><p>
 My professional resume is available through the Resume section of my portfolio website.
-</p>---
+</p>
+
+---
 
 <h2>🔗 Connect With Me</h2><p>
   <strong>GitHub</strong><br/>
