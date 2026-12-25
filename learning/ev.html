@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Electric Vehicles | Engineering Learning</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #07111f;
+            color: #f4f7fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .learn-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        .back-link {
+            color: #48d9ed;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* MAIN HEADING AND INTRODUCTION */
+
+        .hero {
+            width: 100%;
+            padding: 45px 0 35px;
+            text-align: left;
+        }
+
+        .main-heading {
+            width: 100%;
+            max-width: 100%;
+            font-size: clamp(24px, 4vw, 38px);
+            font-weight: 700;
+            color: #f4f7fb;
+            text-align: left;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #27bdd2;
+            margin: 0 0 22px 0;
+        }
+
+        .intro {
+            width: 100%;
+            max-width: 100%;
+            color: #bdcbd9;
+            line-height: 1.8;
+            font-size: 16px;
+            margin: 0;
+            text-align: left;
+        }
+
+        /* LEARNING MODULES */
+
+        .section-heading {
+            font-size: 28px;
+            margin: 25px 0;
+        }
+
+        .section-heading span {
+            color: #ff9b55;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .topic-card {
+            background: linear-gradient(145deg, #112b43, #0b192b);
+            border: 1px solid #27bdd2;
+            border-radius: 16px;
+            padding: 24px;
+            transition: 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-4px);
+            border-color: #ff9b55;
+        }
+
+        .topic-card h3 {
+            color: #55d9ed;
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .topic-card p,
+        .topic-card li {
+            color: #c3d0dd;
+            line-height: 1.7;
+        }
+
+        .topic-card ul {
+            padding-left: 20px;
+        }
+
+        .resource-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 16px;
+            border: 1px solid #ff9b55;
+            border-radius: 25px;
+            color: #ffb477;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .resource-link:hover {
+            background: #ff9b55;
+            color: #07111f;
+        }
+
+        /* LEARNING ROADMAP */
+
+        .roadmap {
+            margin-top: 55px;
+            padding: 25px;
+            border-left: 4px solid #ff9b55;
+            background: #10243a;
+            border-radius: 10px;
+        }
+
+        .roadmap li {
+            margin: 13px 0;
+            color: #c3d0dd;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: #91a5b8;
+            padding: 30px 10px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+            .topic-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-container {
+                padding: 30px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="learn-container">
+
+        <a class="back-link" href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+        <!-- PAGE HEADING -->
+
+        <header class="hero">
+
+            <h1 class="main-heading">
+                ELECTRIC VEHICLES & EV TECHNOLOGY
+            </h1>
+
+            <p class="intro">
+                Explore the engineering technologies behind modern electric
+                vehicles. Learn battery systems, Battery Management Systems,
+                electric motors, power electronics, EV powertrains, charging
+                infrastructure and vehicle integration through structured
+                learning modules and trusted technical resources.
+            </p>
+
+        </header>
+
+        <!-- LEARNING MODULES -->
+
+        <h2 class="section-heading">
+            Explore <span>Learning Modules</span>
+        </h2>
+
+        <section class="topic-grid">
+
+            <article class="topic-card">
+                <h3>01. EV Fundamentals</h3>
+                <p>Understand the basic concepts, architecture and working principles of electric vehicles.</p>
+                <ul>
+                    <li>Introduction to Electric Vehicles</li>
+                    <li>Working Principles of EVs</li>
+                    <li>EV Architecture and Components</li>
+                    <li>EV vs Conventional Vehicles</li>
+                    <li>Advantages and Challenges of EVs</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://afdc.energy.gov/vehicles/electric_basics.html"
+                   target="_blank" rel="noopener noreferrer">
+                    EV Fundamentals ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>02. Types of Electric Vehicles</h3>
+                <p>Explore different electric vehicle architectures and their applications.</p>
+                <ul>
+                    <li>Battery Electric Vehicles (BEV)</li>
+                    <li>Hybrid Electric Vehicles (HEV)</li>
+                    <li>Plug-in Hybrid Electric Vehicles (PHEV)</li>
+                    <li>Fuel Cell Electric Vehicles (FCEV)</li>
+                    <li>Two-Wheeler and Commercial EVs</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://afdc.energy.gov/vehicles/electric_basics_ev.html"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore EV Types ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>03. Battery Technology & Energy Storage</h3>
+                <p>Learn how batteries store and deliver electrical energy in EVs.</p>
+                <ul>
+                    <li>Lithium-Ion Battery Fundamentals</li>
+                    <li>Battery Chemistry: LFP and NMC</li>
+                    <li>Cells, Modules and Battery Packs</li>
+                    <li>Voltage, Current and Capacity</li>
+                    <li>Energy Density and Battery Efficiency</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://batteryuniversity.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Battery University ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>04. Battery Management System (BMS)</h3>
+                <p>Understand how battery systems are monitored, protected and managed.</p>
+                <ul>
+                    <li>BMS Architecture and Functions</li>
+                    <li>State of Charge (SOC)</li>
+                    <li>State of Health (SOH)</li>
+                    <li>Cell Balancing Techniques</li>
+                    <li>Battery Monitoring and Protection</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.ti.com/power-management/battery-management/overview.html"
+                   target="_blank" rel="noopener noreferrer">
+                    TI Battery Management ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>05. Electric Motors & Motor Controllers</h3>
+                <p>Explore electric machines used for vehicle propulsion and motion control.</p>
+                <ul>
+                    <li>DC and BLDC Motors</li>
+                    <li>Permanent Magnet Synchronous Motors (PMSM)</li>
+                    <li>Induction Motors</li>
+                    <li>Torque-Speed Characteristics</li>
+                    <li>Motor Controllers and Drive Systems</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.nidec.com/en/technology/motor/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Motor Technology ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>06. Power Electronics & Inverters</h3>
+                <p>Understand the electronic circuits responsible for power conversion and motor control.</p>
+                <ul>
+                    <li>Power Semiconductor Devices</li>
+                    <li>DC-DC Converters</li>
+                    <li>DC-AC Inverters</li>
+                    <li>Three-Phase Motor Drives</li>
+                    <li>Power Conversion and Efficiency</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.infineon.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Infineon Power Electronics ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>07. EV Powertrain & Vehicle Integration</h3>
+                <p>Learn how batteries, motors and controllers work together in an electric vehicle.</p>
+                <ul>
+                    <li>Electric Powertrain Architecture</li>
+                    <li>Transmission and Drivetrain</li>
+                    <li>Vehicle Control Unit (VCU)</li>
+                    <li>CAN Communication in EVs</li>
+                    <li>Thermal Management Systems</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.mathworks.com/solutions/electrification.html"
+                   target="_blank" rel="noopener noreferrer">
+                    EV System Simulation ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>08. EV Charging Infrastructure</h3>
+                <p>Explore charging technologies, electrical infrastructure and charging systems.</p>
+                <ul>
+                    <li>AC and DC Charging</li>
+                    <li>Onboard and Offboard Chargers</li>
+                    <li>Charging Connectors and Standards</li>
+                    <li>Charging Stations and Infrastructure</li>
+                    <li>Smart Charging and Grid Integration</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://afdc.energy.gov/fuels/electricity_infrastructure.html"
+                   target="_blank" rel="noopener noreferrer">
+                    EV Charging Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>09. Regenerative Braking & Energy Management</h3>
+                <p>Understand how electric vehicles recover and efficiently manage energy.</p>
+                <ul>
+                    <li>Regenerative Braking Fundamentals</li>
+                    <li>Energy Recovery Systems</li>
+                    <li>Brake Blending Concepts</li>
+                    <li>Energy Management Strategies</li>
+                    <li>Vehicle Efficiency and Range Optimization</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.energy.gov/eere/vehicles"
+                   target="_blank" rel="noopener noreferrer">
+                    Vehicle Energy Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>10. EV Design, Testing & Future Technologies</h3>
+                <p>Discover the engineering, validation and emerging technologies shaping electric mobility.</p>
+                <ul>
+                    <li>EV Design and System Integration</li>
+                    <li>Battery and Motor Testing</li>
+                    <li>Vehicle Performance Evaluation</li>
+                    <li>Battery Recycling and Second Life</li>
+                    <li>Solid-State Batteries and Future EVs</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.nrel.gov/transportation/"
+                   target="_blank" rel="noopener noreferrer">
+                    NREL Transportation Research ↗
+                </a>
+            </article>
+
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+
+        <section class="roadmap">
+
+            <h2 class="section-heading">
+                Recommended <span>Learning Roadmap</span>
+            </h2>
+
+            <ol>
+                <li>Understand EV fundamentals, architectures and vehicle types.</li>
+                <li>Study battery chemistry, battery packs and energy storage.</li>
+                <li>Learn BMS functions, SOC, SOH and cell balancing.</li>
+                <li>Explore electric motors, motor controllers and drive systems.</li>
+                <li>Study power electronics, converters and inverters.</li>
+                <li>Understand EV powertrain integration and CAN communication.</li>
+                <li>Learn charging infrastructure and regenerative braking.</li>
+                <li>Explore EV testing, simulation and emerging technologies.</li>
+                <li>Build practical EV-related projects and document your work.</li>
+            </ol>
+
+        </section>
+
+        <footer>
+            Learn · Build · Innovate
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -19,15 +19,66 @@
 </head>
 
 <body>
-  <header class="site-header"><a class="brand" href="#home"><img src="assets/sk-engineering-logo.png"
-        alt="SK Engineering Knowledge Atlas logo"><span>SK ENGINEERING<br><b>KNOWLEDGE ATLAS</b></span></a><button
-      class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav"><a href="#home" class="active">Home</a><a href="#profile">Profile</a><a
-        href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a
-        href="#knowledge">Knowledge Atlas</a><a href="#contact">Contact</a></nav>
-    <div class="header-actions"><a class="resume-btn" href="assets/Sohan_Kumar_Resume.pdf" download>⇩ Download
-        Resume</a><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼ ◐</button></div>
-  </header>
+  <header class="site-header">
+
+    <a class="brand" href="#home">
+        <img
+            src="assets/sk-logo-green.jpg"
+            alt="SK Engineering Knowledge Atlas Logo"
+        >
+        <span>
+            SK ENGINEERING<br>
+            <b>KNOWLEDGE ATLAS</b>
+        </span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+    >
+        ☰
+    </button>
+
+    <nav class="nav" id="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#knowledge">Knowledge Atlas</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a
+            class="resume-btn"
+            href="assets/Sohan_Kumar_Resume.pdf"
+            download
+        >
+            Download Resume
+        </a>
+
+        <a
+    class="resume-btn"
+    href="https://github.com/sohan-mechatronics"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    GitHub Profile ↗
+</a>
+
+        <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+        >
+            ◐
+        </button>
+    </div>
+
+</header>
   <main>
     <section class="hero section" id="home">
       <div class="hero-copy">
@@ -42,65 +93,11 @@
             href="#projects">▷ View Projects</a></div>
       </div>
       <div class="hero-visual" aria-label="Futuristic industrial robotics illustration">
-        <div class="visual-grid"></div>
-        
-        
-  <svg class=" robot-illustration" viewBox="0 0 520 430" role="img" aria-labelledby="robotTitle robotDesc"
-            xmlns="http://www.w3.org/2000/svg">
-          <title id="robotTitle">Industrial robotic arm</title>
-          <desc id="robotDesc">A stylized cyan and orange industrial robotic arm in a futuristic automation cell.</desc>
-          <defs>
-            <linearGradient id="armMetal" x1="0" y1="0" x2="1" y2="1">
-              <stop stop-color="#d8f6ff" />
-              <stop offset=".42" stop-color="#4a91ad" />
-              <stop offset="1" stop-color="#102d42" />
-            </linearGradient>
-            <linearGradient id="armGlow" x1="0" y1="0" x2="1" y2="1">
-              <stop stop-color="#12d8ff" />
-              <stop offset="1" stop-color="#ff9f0a" />
-            </linearGradient>
-            <filter id="neon">
-              <feGaussianBlur stdDeviation="5" result="blur" />
-              <feMerge>
-                <feMergeNode in="blur" />
-                <feMergeNode in="SourceGraphic" />
-              </feMerge>
-            </filter>
-          </defs>
-          <g fill="none" stroke="#12d8ff" opacity=".22">
-            <circle cx="270" cy="208" r="172" />
-            <circle cx="270" cy="208" r="142" stroke-dasharray="5 9" />
-            <path d="M24 340H496M54 72H466M72 38V380M448 38V380" />
-          </g>
-          <g stroke="#12d8ff" stroke-width="2" opacity=".45" fill="none">
-            <path d="M72 112h75l20-20h54M380 94h52v45h-28M390 324h60v-35h32" />
-            <circle cx="221" cy="92" r="4" />
-            <circle cx="404" cy="139" r="4" />
-          </g>
-          <g filter="url(#neon)">
-            <path d="M110 345h300" stroke="#ff9f0a" stroke-width="5" stroke-linecap="round" />
-            <path d="M166 344l30-50 65-6 38-70-28-28-60 17-36 61-44 14-18 39z" fill="url(#armMetal)" stroke="#12d8ff"
-              stroke-width="4" />
-            <path d="M226 243l42-72 58 8 20 35-47 55-38 21-30-13z" fill="url(#armMetal)" stroke="#12d8ff"
-              stroke-width="4" />
-            <path d="M304 183l48-53 42 7 14 28-47 48-35 1z" fill="url(#armMetal)" stroke="#12d8ff" stroke-width="4" />
-            <path d="M397 137l22-27 25 4-9 20 18 7-4 14-29-6-16 13z" fill="#d9f7ff" stroke="#ff9f0a" stroke-width="4" />
-            <path d="M151 344l10-35 35-15 25 20-8 30z" fill="#0b263a" stroke="#ff9f0a" stroke-width="4" />
-            <g fill="#061421" stroke="#12d8ff" stroke-width="5">
-              <circle cx="194" cy="294" r="27" />
-              <circle cx="298" cy="184" r="24" />
-              <circle cx="373" cy="145" r="19" />
-            </g>
-            <g fill="#ff9f0a">
-              <circle cx="194" cy="294" r="8" />
-              <circle cx="298" cy="184" r="7" />
-              <circle cx="373" cy="145" r="6" />
-            </g>
-          </g>
-          <g fill="#dffaff" font-family="Arial,sans-serif" font-size="11" letter-spacing="2"><text x="45"
-              y="390">ROBOTICS</text><text x="375" y="390">AUTOMATION</text></g>
-          </svg>
-          <div class="visual-label label-bottom"><b>01</b> INDUSTRIAL ROBOTICS <span>● ONLINE</span></div>
+        <img
+    class="hero-portfolio-image"
+    src="assets/linkedin-workspace-visual.jpg"
+    alt="Sohan Kumar's LinkedIn profile displayed on a laptop"
+>
         </div>
         <div class="hero-stats">
           <div><b>♙ B.E. Mechatronics</b><span>Chandigarh University<br>2025 – 2028</span></div>
@@ -312,6 +309,14 @@
               <li>Practiced timers, counters, latching, sequencing and motor control logic.</li>
               <li>Gained practical exposure to HMI and SCADA interfacing with PLC-based automation systems.</li>
             </ul>
+            <a
+    class="btn outline"
+    href="https://drive.google.com/file/d/1jaRGyVJMdGaisHyeMnVAymqCxhKrTNST/view"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    View Certificate ↗
+</a>
           </div>
         </article>
         <article class="training"><b>02</b>
@@ -323,39 +328,93 @@
               <li>Gained exposure to railway substation operations and electrical distribution systems.</li>
               <li>Learned basic electrical safety practices and industrial working procedures.</li>
             </ul>
+            <a class="btn outline"
+   href="https://drive.google.com/file/d/1ap9czUKvFLYyHnkaRnLV4yzcwhuzS2CP/view"
+   target="_blank"
+   rel="noopener">
+   View Certificate ↗
+</a>
           </div>
         </article>
       </div>
     </section>
     <section class="section" id="interests">
-      <div class="heading">
+    <div class="heading">
         <p class="eyebrow">WHAT I EXPLORE</p>
         <h2>Areas of <em>Interest</em></h2>
         <p>Key domains I am passionate about and eager to explore further.</p>
-      </div>
-      <div class="interest-grid">
+    </div>
+
+    <div class="interest-grid">
+
+         <!-- 01 Robotics & Autonomous Systems -->
+
         <article>
-          <div>⚙</div>
-          <h3>Robotics & Autonomous Systems</h3>
+            <div>🤖</div>
+            <h3>Robotics & Autonomous Systems</h3>
+
+            <a class="btn outline"
+               href="learning/robotics.html">
+                Explore & Learn ↗️
+            </a>
         </article>
+
+
+        <!-- 02 Industrial Automation -->
+
         <article>
-          <div>▣</div>
-          <h3>Industrial Automation & Smart Manufacturing</h3>
+            <div>🏭</div>
+            <h3>Industrial Automation & Smart Manufacturing</h3>
+
+            <a class="btn outline"
+               href="learning/industrial-automation.html">
+                Explore & Learn ↗️
+            </a>
         </article>
+
+
+        <!-- 03 AI Integration -->
+
         <article>
-          <div>AI</div>
-          <h3>AI Integration in Robotics & Automation</h3>
+            <div>🧠</div>
+            <h3>AI Integration in Robotics & Automation</h3>
+
+            <a class="btn outline"
+               href="learning/ai-robotics.html">
+                Explore & Learn ↗️
+            </a>
         </article>
+
+
+        <!-- 04 Electric Vehicles -->
+
         <article>
-          <div>ϟ</div>
-          <h3>Electric Vehicles (EVs)</h3>
+            <div>⚡</div>
+            <h3>Electric Vehicles (EVs)</h3>
+
+            <a class="btn outline"
+               href="learning/ev.html">
+                Explore & Learn ↗️
+            </a>
         </article>
+
+
+        <!-- 05 Embedded Systems & IoT -->
+
         <article>
-          <div>▦</div>
-          <h3>Embedded Systems & IoT</h3>
+            <div>🔌</div>
+            <h3>Embedded Systems & IoT</h3>
+
+            <a class="btn outline"
+               href="learning/embedded-iot.html">
+                Explore & Learn ↗️
+            </a>
         </article>
-      </div>
-    </section>
+
+    </div>
+
+</section>
+</section>
     <section class="section" id="activities">
       <div class="heading">
         <p class="eyebrow">BEYOND ACADEMICS</p>
@@ -391,16 +450,111 @@
             <h3>AI Tools & ChatGPT Workshop</h3>
             <p>Completed an online workshop on AI Tools and ChatGPT, focusing on practical applications in engineering.
             </p><small>Be10X · Online · 2025</small>
+            <a
+    class="btn outline"
+    href="https://drive.google.com/file/d/19ekyEWLAI_fzBL5-YF/view"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    View Certificate ↗
+</a>
           </div>
         </article>
-        <article class="cert"><b>02</b>
-          <div class="cert-icon">⚙</div>
-          <div>
-            <h3>Robotics Workshop (10 Days)</h3>
-            <p>Participated in a 10-day hands-on robotics workshop conducted by external experts.</p><small>Government
-              Polytechnic, Katihar · Offline · 2025</small>
-          </div>
-        </article>
+        <article class="cert">
+    <b>02</b>
+    <div class="cert-icon">⚙</div>
+    <div>
+        <h3>Robotics Workshop (1 Week)</h3>
+        <p>
+            Participated in a one-week hands-on robotics workshop
+            conducted by external experts, gaining practical
+            exposure to robotics concepts and applications.
+        </p>
+        <small>Government Polytechnic, Katihar · Offline · 2025</small>
+
+        <a
+            class="btn outline"
+            href="https://drive.google.com/file/d/136nmyyVs6CNnEwV1Xpx8vI3hUkgcliXh/view"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            View Certificate ↗
+        </a>
+    </div>
+</article>
+        <!-- CARD 03: GOOGLE PROJECT MANAGEMENT -->
+<article class="cert">
+    <b>03</b>
+    <div class="cert-icon">📊 PM</div>
+    <div>
+        <h3>Foundations of Project Management</h3>
+        <p>Completed the Foundations of Project Management certification offered by Google.</p>
+        <small>Google · September 2026</small>
+        <a class="btn outline"
+           href="https://drive.google.com/file/d/1ZsGrg7JxKEMj7jrItOPS1ihuvICCtjmq/view"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Certificate ↗
+        </a>
+    </div>
+</article>
+
+<!-- CARD 04: SEEK - CHANDIGARH UNIVERSITY -->
+<article class="cert">
+    <b>04</b>
+    <div class="cert-icon">🌍</div>
+    <div>
+        <h3>SEEK – Chandigarh University</h3>
+        <p>Certificate associated with Sustainable Development, Peace Education, Global Citizenship and Social Responsibility.</p>
+        <small>UNESCO MGIEP · September 2025</small>
+        <a class="btn outline"
+           href="https://drive.google.com/file/d/1MMeI0ow_HYDipGal3AS4uJe1XTOUgNqd/view"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Certificate ↗
+        </a>
+    </div>
+</article>
+
+<!-- CARD 05: ENVIRONMENT SCIENCE -->
+<article class="cert">
+    <b>05</b>
+    <div class="cert-icon">🌱</div>
+    <div>
+        <h3>Environment Science, Waste, and Disaster Management</h3>
+        <p>Certification issued by Chandigarh University.</p>
+        <small>Chandigarh University · September 2025</small>
+        <a class="btn outline"
+           href="https://drive.google.com/file/d/1oKJZYW0eRcnthuufvQ_oK3rbzOmk2fOg/view"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Certificate ↗
+        </a>
+    </div>
+</article>
+      <article class="cert">
+    <b>03</b>
+    <div class="cert-icon">✦ IN</div>
+    <div>
+        <h3>Gender Equity & Workplace Inclusion</h3>
+        <p>
+            Completed five LinkedIn Learning courses covering
+            gender bias awareness, diversity and inclusion,
+            workplace culture, leadership and interpersonal
+            communication.
+        </p>
+        <small>LinkedIn Learning · Online · September 2025</small>
+
+        <a
+            class="btn outline"
+            href="https://drive.google.com/file/d/1lxgl_FFfeYPgQsUBpN4p0H41hGW9uLXd/view"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            View Certificates ↗
+        </a>
+    </div>
+</article>
       </div>
       <p class="note">Review provider, mode and year against the original certificates before publishing.</p>
     </section>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Embedded Systems & IoT | Engineering Learning</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #07111f;
+            color: #f4f7fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .learn-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        .back-link {
+            color: #48d9ed;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* MAIN HEADING AND INTRODUCTION */
+
+        .hero {
+            width: 100%;
+            padding: 45px 0 35px;
+            text-align: left;
+        }
+
+        .main-heading {
+            width: 100%;
+            max-width: 100%;
+            font-size: clamp(24px, 4vw, 38px);
+            font-weight: 700;
+            color: #f4f7fb;
+            text-align: left;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #27bdd2;
+            margin: 0 0 22px 0;
+        }
+
+        .intro {
+            width: 100%;
+            max-width: 100%;
+            color: #bdcbd9;
+            line-height: 1.8;
+            font-size: 16px;
+            margin: 0;
+            text-align: left;
+        }
+
+        /* LEARNING MODULES */
+
+        .section-heading {
+            font-size: 28px;
+            margin: 25px 0;
+        }
+
+        .section-heading span {
+            color: #ff9b55;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .topic-card {
+            background: linear-gradient(145deg, #112b43, #0b192b);
+            border: 1px solid #27bdd2;
+            border-radius: 16px;
+            padding: 24px;
+            transition: 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-4px);
+            border-color: #ff9b55;
+        }
+
+        .topic-card h3 {
+            color: #55d9ed;
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .topic-card p,
+        .topic-card li {
+            color: #c3d0dd;
+            line-height: 1.7;
+        }
+
+        .topic-card ul {
+            padding-left: 20px;
+        }
+
+        .resource-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 16px;
+            border: 1px solid #ff9b55;
+            border-radius: 25px;
+            color: #ffb477;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .resource-link:hover {
+            background: #ff9b55;
+            color: #07111f;
+        }
+
+        /* LEARNING ROADMAP */
+
+        .roadmap {
+            margin-top: 55px;
+            padding: 25px;
+            border-left: 4px solid #ff9b55;
+            background: #10243a;
+            border-radius: 10px;
+        }
+
+        .roadmap li {
+            margin: 13px 0;
+            color: #c3d0dd;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: #91a5b8;
+            padding: 30px 10px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+            .topic-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-container {
+                padding: 30px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="learn-container">
+
+        <a class="back-link" href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+        <!-- PAGE HEADING -->
+
+        <header class="hero">
+
+            <h1 class="main-heading">
+                EMBEDDED SYSTEMS & INTERNET OF THINGS (IoT)
+            </h1>
+
+            <p class="intro">
+                Explore the world of embedded electronics and connected
+                intelligent devices. Learn microcontrollers, Arduino,
+                ESP32, sensor interfacing, embedded programming,
+                communication protocols, IoT architecture, cloud platforms
+                and intelligent connected systems through structured
+                learning modules and trusted technical resources.
+            </p>
+
+        </header>
+
+        <!-- LEARNING MODULES -->
+
+        <h2 class="section-heading">
+            Explore <span>Learning Modules</span>
+        </h2>
+
+        <section class="topic-grid">
+
+            <article class="topic-card">
+                <h3>01. Embedded Systems Fundamentals</h3>
+                <p>Understand the architecture and working principles of embedded electronic systems.</p>
+                <ul>
+                    <li>Introduction to Embedded Systems</li>
+                    <li>Embedded System Architecture</li>
+                    <li>Hardware and Software Components</li>
+                    <li>Real-Time Operating Systems (RTOS)</li>
+                    <li>Embedded Applications and Design</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.arm.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore ARM Technologies ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>02. Microcontrollers – 8051, AVR & ARM</h3>
+                <p>Learn the architecture and programming of commonly used microcontrollers.</p>
+                <ul>
+                    <li>8051 Microcontroller Architecture</li>
+                    <li>AVR Microcontroller Fundamentals</li>
+                    <li>ARM Cortex-M Architecture</li>
+                    <li>Registers, Memory and Timers</li>
+                    <li>Interrupts and Peripheral Control</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://developer.arm.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    ARM Developer Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>03. Arduino Programming & Development</h3>
+                <p>Build practical embedded applications using Arduino development boards.</p>
+                <ul>
+                    <li>Arduino UNO and Board Architecture</li>
+                    <li>Arduino IDE and C/C++ Basics</li>
+                    <li>Digital and Analog I/O</li>
+                    <li>PWM and Interrupt Programming</li>
+                    <li>Libraries and Hardware Interfacing</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.arduino.cc/"
+                   target="_blank" rel="noopener noreferrer">
+                    Official Arduino Documentation ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>04. ESP32 & ESP8266 Development</h3>
+                <p>Explore wireless-enabled microcontrollers for connected embedded applications.</p>
+                <ul>
+                    <li>ESP32 Architecture and Features</li>
+                    <li>ESP8266 Fundamentals</li>
+                    <li>Wi-Fi and Bluetooth Connectivity</li>
+                    <li>GPIO and Peripheral Interfacing</li>
+                    <li>ESP32-Based Automation Projects</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.espressif.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Espressif Documentation ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>05. Sensors & Actuator Interfacing</h3>
+                <p>Understand how embedded systems collect real-world data and control devices.</p>
+                <ul>
+                    <li>Temperature and Humidity Sensors</li>
+                    <li>IR and Ultrasonic Sensors</li>
+                    <li>LDR and Proximity Sensors</li>
+                    <li>Servo and DC Motor Interfacing</li>
+                    <li>ADC, DAC and Signal Conditioning</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://learn.adafruit.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Adafruit Learning System ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>06. Communication Protocols</h3>
+                <p>Learn how embedded devices exchange information with sensors and other controllers.</p>
+                <ul>
+                    <li>UART Serial Communication</li>
+                    <li>SPI Communication Protocol</li>
+                    <li>I2C Communication Protocol</li>
+                    <li>CAN Bus Fundamentals</li>
+                    <li>RS-232 and RS-485 Communication</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.nxp.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    NXP Semiconductor Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>07. Internet of Things (IoT) Fundamentals</h3>
+                <p>Understand how physical devices connect, communicate and exchange information over networks.</p>
+                <ul>
+                    <li>Introduction to IoT Architecture</li>
+                    <li>IoT Devices and Gateways</li>
+                    <li>MQTT and HTTP Protocols</li>
+                    <li>Device Connectivity and Data Transfer</li>
+                    <li>IoT Applications in Industry and Homes</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://mqtt.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    MQTT Official Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>08. IoT Cloud Platforms & Data Monitoring</h3>
+                <p>Explore cloud-connected systems for collecting, storing and visualizing device data.</p>
+                <ul>
+                    <li>Cloud Computing Fundamentals</li>
+                    <li>IoT Data Collection and Storage</li>
+                    <li>Real-Time Monitoring Dashboards</li>
+                    <li>Device Management and Cloud APIs</li>
+                    <li>Data Visualization and Alerts</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://thingspeak.mathworks.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore ThingSpeak ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>09. Wireless Communication & Connectivity</h3>
+                <p>Learn wireless technologies used in connected devices and smart systems.</p>
+                <ul>
+                    <li>Wi-Fi and Bluetooth Low Energy</li>
+                    <li>Zigbee and LoRaWAN</li>
+                    <li>Cellular IoT Connectivity</li>
+                    <li>Wireless Sensor Networks</li>
+                    <li>Network Security Fundamentals</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://lora-alliance.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    LoRa Alliance Resources ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>10. Embedded AI & Smart IoT Projects</h3>
+                <p>Explore intelligent processing and practical applications using connected embedded devices.</p>
+                <ul>
+                    <li>Edge AI Fundamentals</li>
+                    <li>TinyML and Embedded Machine Learning</li>
+                    <li>Smart Home Automation</li>
+                    <li>IoT-Based Industrial Monitoring</li>
+                    <li>Intelligent Sensor and Control Systems</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.tensorflow.org/lite/microcontrollers"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore TensorFlow Lite Micro ↗
+                </a>
+            </article>
+
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+
+        <section class="roadmap">
+
+            <h2 class="section-heading">
+                Recommended <span>Learning Roadmap</span>
+            </h2>
+
+            <ol>
+                <li>Understand electronics and embedded system fundamentals.</li>
+                <li>Study microcontroller architecture, memory and peripherals.</li>
+                <li>Learn C/C++ programming and Arduino development.</li>
+                <li>Explore ESP32, ESP8266 and sensor interfacing.</li>
+                <li>Learn UART, SPI, I2C and CAN communication.</li>
+                <li>Understand IoT architecture, MQTT and wireless connectivity.</li>
+                <li>Explore cloud platforms and real-time data monitoring.</li>
+                <li>Study Edge AI and TinyML applications.</li>
+                <li>Build practical embedded and IoT projects.</li>
+            </ol>
+
+        </section>
+
+        <footer>
+            Learn · Build · Innovate
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Robotics & Autonomous Systems | Engineering Learning</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #07111f;
+            color: #f4f7fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .learn-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        .back-link {
+            color: #48d9ed;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* MAIN HEADING AND INTRODUCTION */
+
+        .hero {
+            width: 100%;
+            padding: 45px 0 35px;
+            text-align: left;
+        }
+
+        .main-heading {
+            width: 100%;
+            max-width: 100%;
+            font-size: clamp(24px, 4vw, 38px);
+            font-weight: 700;
+            color: #f4f7fb;
+            text-align: left;
+            white-space: nowrap;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #27bdd2;
+            margin: 0 0 22px 0;
+        }
+
+        .intro {
+            width: 100%;
+            max-width: 100%;
+            color: #bdcbd9;
+            line-height: 1.8;
+            font-size: 16px;
+            margin: 0;
+            text-align: left;
+        }
+
+        /* LEARNING MODULES */
+
+        .section-heading {
+            font-size: 28px;
+            margin: 25px 0;
+        }
+
+        .section-heading span {
+            color: #ff9b55;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .topic-card {
+            background: linear-gradient(145deg, #112b43, #0b192b);
+            border: 1px solid #27bdd2;
+            border-radius: 16px;
+            padding: 24px;
+            transition: 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-4px);
+            border-color: #ff9b55;
+        }
+
+        .topic-card h3 {
+            color: #55d9ed;
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .topic-card p,
+        .topic-card li {
+            color: #c3d0dd;
+            line-height: 1.7;
+        }
+
+        .topic-card ul {
+            padding-left: 20px;
+        }
+
+        .resource-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 16px;
+            border: 1px solid #ff9b55;
+            border-radius: 25px;
+            color: #ffb477;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .resource-link:hover {
+            background: #ff9b55;
+            color: #07111f;
+        }
+
+        /* LEARNING ROADMAP */
+
+        .roadmap {
+            margin-top: 55px;
+            padding: 25px;
+            border-left: 4px solid #ff9b55;
+            background: #10243a;
+            border-radius: 10px;
+        }
+
+        .roadmap li {
+            margin: 13px 0;
+            color: #c3d0dd;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: #91a5b8;
+            padding: 30px 10px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+            .topic-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-container {
+                padding: 30px 16px;
+            }
+
+            .main-heading {
+                white-space: normal;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="learn-container">
+
+        <a class="back-link" href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+        <!-- PAGE HEADING -->
+
+        <header class="hero">
+
+            <h1 class="main-heading">
+                ROBOTICS & AUTONOMOUS SYSTEMS
+            </h1>
+
+            <p class="intro">
+                Explore robotics from fundamentals to intelligent autonomous
+                machines. Learn robot mechanisms, sensors, control systems,
+                programming, ROS 2, computer vision and navigation through
+                structured topics and trusted learning resources.
+            </p>
+
+        </header>
+
+        <!-- LEARNING MODULES -->
+
+        <h2 class="section-heading">
+            Explore <span>Learning Modules</span>
+        </h2>
+
+        <section class="topic-grid">
+
+            <article class="topic-card">
+                <h3>01. Robotics Fundamentals</h3>
+                <p>Understand the basic principles and building blocks of robots.</p>
+                <ul>
+                    <li>Introduction to Robotics</li>
+                    <li>Types of Industrial Robots</li>
+                    <li>Robot Components and Architecture</li>
+                    <li>Degrees of Freedom (DOF)</li>
+                    <li>End Effectors and Grippers</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.britannica.com/technology/robot-technology"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Fundamentals ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>02. Sensors & Actuators</h3>
+                <p>Learn how robots sense their environment and perform actions.</p>
+                <ul>
+                    <li>IR and Ultrasonic Sensors</li>
+                    <li>LiDAR and Proximity Sensors</li>
+                    <li>Encoders and IMU</li>
+                    <li>DC Motors, Servo Motors and BLDC</li>
+                    <li>Motor Drivers and Actuation</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.arduino.cc/"
+                   target="_blank" rel="noopener noreferrer">
+                    Arduino Learning ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>03. Robot Kinematics</h3>
+                <p>Understand robot movement, position and orientation mathematically.</p>
+                <ul>
+                    <li>Coordinate Frames</li>
+                    <li>Forward Kinematics</li>
+                    <li>Inverse Kinematics</li>
+                    <li>Homogeneous Transformation</li>
+                    <li>Robot Trajectory Planning</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://modernrobotics.northwestern.edu/"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn Modern Robotics ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>04. Arduino & Embedded Robotics</h3>
+                <p>Build practical robot systems using microcontrollers.</p>
+                <ul>
+                    <li>Arduino UNO and ESP32</li>
+                    <li>Digital and Analog Inputs</li>
+                    <li>PWM and Motor Control</li>
+                    <li>Sensor Interfacing</li>
+                    <li>Embedded C/C++ Programming</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.arduino.cc/"
+                   target="_blank" rel="noopener noreferrer">
+                    Start Arduino ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>05. ROS 2 & Robot Simulation</h3>
+                <p>Learn the software framework used in modern robotics.</p>
+                <ul>
+                    <li>ROS 2 Architecture</li>
+                    <li>Nodes, Topics and Services</li>
+                    <li>Packages and Launch Files</li>
+                    <li>URDF and Robot Models</li>
+                    <li>Gazebo Simulation</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.ros.org/en/jazzy/"
+                   target="_blank" rel="noopener noreferrer">
+                    Official ROS 2 Docs ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>06. AI & Computer Vision</h3>
+                <p>Explore intelligent perception and decision-making in robots.</p>
+                <ul>
+                    <li>Python for Robotics</li>
+                    <li>OpenCV Fundamentals</li>
+                    <li>Image Processing</li>
+                    <li>Object Detection and YOLO</li>
+                    <li>AI-based Robot Applications</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.opencv.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    OpenCV Documentation ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>07. SLAM & Autonomous Navigation</h3>
+                <p>Understand how autonomous robots map and navigate environments.</p>
+                <ul>
+                    <li>Simultaneous Localization and Mapping</li>
+                    <li>Occupancy Grid Maps</li>
+                    <li>Path Planning Algorithms</li>
+                    <li>Obstacle Avoidance</li>
+                    <li>ROS 2 Navigation Stack</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://docs.nav2.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Nav2 ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>08. NVIDIA Isaac Robotics</h3>
+                <p>Explore accelerated simulation, perception and AI robotics tools.</p>
+                <ul>
+                    <li>NVIDIA Isaac Sim</li>
+                    <li>Isaac ROS Packages</li>
+                    <li>Visual SLAM</li>
+                    <li>AI Robot Perception</li>
+                    <li>Simulation and Testing</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://nvidia-isaac-ros.github.io/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Isaac ROS ↗
+                </a>
+            </article>
+
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+
+        <section class="roadmap">
+
+            <h2 class="section-heading">
+                Recommended <span>Learning Roadmap</span>
+            </h2>
+
+            <ol>
+                <li>Start with Robotics Fundamentals and basic electronics.</li>
+                <li>Learn sensors, actuators and Arduino programming.</li>
+                <li>Study robot kinematics and control systems.</li>
+                <li>Learn Python, ROS 2 and Gazebo simulation.</li>
+                <li>Explore computer vision, SLAM and autonomous navigation.</li>
+                <li>Build practical robotics projects and document your work.</li>
+            </ol>
+
+        </section>
+
+        <footer>
+            Learn · Build · Innovate
+        </footer>
+
+    </main>
+
+</body>
+</html>

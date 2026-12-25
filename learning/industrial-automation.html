@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Industrial Automation & Smart Manufacturing | Engineering Learning</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #07111f;
+            color: #f4f7fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .learn-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        .back-link {
+            color: #48d9ed;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* MAIN HEADING AND INTRODUCTION */
+
+        .hero {
+            width: 100%;
+            padding: 45px 0 35px;
+            text-align: left;
+        }
+
+        .main-heading {
+            width: 100%;
+            max-width: 100%;
+            font-size: clamp(24px, 4vw, 38px);
+            font-weight: 700;
+            color: #f4f7fb;
+            text-align: left;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #27bdd2;
+            margin: 0 0 22px 0;
+        }
+
+        .intro {
+            width: 100%;
+            max-width: 100%;
+            color: #bdcbd9;
+            line-height: 1.8;
+            font-size: 16px;
+            margin: 0;
+            text-align: left;
+        }
+
+        /* LEARNING MODULES */
+
+        .section-heading {
+            font-size: 28px;
+            margin: 25px 0;
+        }
+
+        .section-heading span {
+            color: #ff9b55;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .topic-card {
+            background: linear-gradient(145deg, #112b43, #0b192b);
+            border: 1px solid #27bdd2;
+            border-radius: 16px;
+            padding: 24px;
+            transition: 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-4px);
+            border-color: #ff9b55;
+        }
+
+        .topic-card h3 {
+            color: #55d9ed;
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .topic-card p,
+        .topic-card li {
+            color: #c3d0dd;
+            line-height: 1.7;
+        }
+
+        .topic-card ul {
+            padding-left: 20px;
+        }
+
+        .resource-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 16px;
+            border: 1px solid #ff9b55;
+            border-radius: 25px;
+            color: #ffb477;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .resource-link:hover {
+            background: #ff9b55;
+            color: #07111f;
+        }
+
+        /* LEARNING ROADMAP */
+
+        .roadmap {
+            margin-top: 55px;
+            padding: 25px;
+            border-left: 4px solid #ff9b55;
+            background: #10243a;
+            border-radius: 10px;
+        }
+
+        .roadmap li {
+            margin: 13px 0;
+            color: #c3d0dd;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: #91a5b8;
+            padding: 30px 10px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+            .topic-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-container {
+                padding: 30px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="learn-container">
+
+        <a class="back-link" href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+        <!-- PAGE HEADING -->
+
+        <header class="hero">
+
+            <h1 class="main-heading">
+                INDUSTRIAL AUTOMATION & SMART MANUFACTURING
+            </h1>
+
+            <p class="intro">
+                Explore industrial automation from fundamental control systems
+                to intelligent smart factories. Learn PLC programming, SCADA,
+                HMI, VFDs, industrial sensors, communication protocols,
+                robotics and Industry 4.0 technologies through structured
+                learning modules and trusted technical resources.
+            </p>
+
+        </header>
+
+        <!-- LEARNING MODULES -->
+
+        <h2 class="section-heading">
+            Explore <span>Learning Modules</span>
+        </h2>
+
+        <section class="topic-grid">
+
+            <article class="topic-card">
+                <h3>01. Fundamentals of Industrial Automation</h3>
+                <p>Understand the principles, architecture and applications of industrial automation.</p>
+                <ul>
+                    <li>Introduction to Industrial Automation</li>
+                    <li>Levels of Automation</li>
+                    <li>Open Loop and Closed Loop Control</li>
+                    <li>Industrial Control Systems</li>
+                    <li>Automation in Manufacturing Industries</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.siemens.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Siemens ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>02. PLC Programming & Logic Control</h3>
+                <p>Learn how Programmable Logic Controllers control industrial machines and processes.</p>
+                <ul>
+                    <li>PLC Architecture and Working</li>
+                    <li>Digital and Analog I/O</li>
+                    <li>Ladder Logic Programming</li>
+                    <li>Timers and Counters</li>
+                    <li>PLC Interfacing and Troubleshooting</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.siemens.com/global/en/products/automation/topic-areas/sce.html"
+                   target="_blank" rel="noopener noreferrer">
+                    Siemens SCE Learning ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>03. SCADA Systems</h3>
+                <p>Understand how industries monitor and supervise large-scale processes.</p>
+                <ul>
+                    <li>SCADA Architecture</li>
+                    <li>Data Acquisition and Monitoring</li>
+                    <li>Human Machine Interface Integration</li>
+                    <li>Alarms and Historical Trends</li>
+                    <li>Remote Process Monitoring</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.siemens.com/global/en/products/automation/industry-software/automation-software/scada.html"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore SCADA ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>04. HMI & Industrial Operator Panels</h3>
+                <p>Learn how operators interact with automated machines and production systems.</p>
+                <ul>
+                    <li>HMI Fundamentals</li>
+                    <li>Screen and Interface Designing</li>
+                    <li>Industrial Process Visualization</li>
+                    <li>Alarm and Status Displays</li>
+                    <li>PLC-HMI Communication</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.siemens.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore HMI Technologies ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>05. VFD & Motor Control Systems</h3>
+                <p>Understand industrial motor speed control and efficient electrical drives.</p>
+                <ul>
+                    <li>Variable Frequency Drive Fundamentals</li>
+                    <li>VFD Working Principles</li>
+                    <li>Frequency and Speed Control</li>
+                    <li>Motor Starting and Protection</li>
+                    <li>Drive Configuration and Applications</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.se.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Schneider Electric ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>06. Industrial Sensors & Instrumentation</h3>
+                <p>Learn how industrial systems measure physical parameters and detect process conditions.</p>
+                <ul>
+                    <li>Proximity and Photoelectric Sensors</li>
+                    <li>Temperature and Pressure Sensors</li>
+                    <li>Flow and Level Measurement</li>
+                    <li>Transmitters and Signal Conditioning</li>
+                    <li>Industrial Calibration</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.automationdirect.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore Automation Components ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>07. Industrial Communication Networks</h3>
+                <p>Understand how industrial devices exchange information and coordinate operations.</p>
+                <ul>
+                    <li>Industrial Ethernet</li>
+                    <li>PROFINET and PROFIBUS</li>
+                    <li>Modbus RTU and TCP</li>
+                    <li>OPC UA Fundamentals</li>
+                    <li>Device-to-Device Communication</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://opcfoundation.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    OPC Foundation ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>08. Industrial Robotics & Automation</h3>
+                <p>Explore robotic systems used in modern automated production environments.</p>
+                <ul>
+                    <li>Industrial Robot Applications</li>
+                    <li>Robot Programming Basics</li>
+                    <li>Pick and Place Operations</li>
+                    <li>Robotic Welding and Assembly</li>
+                    <li>PLC and Robot Integration</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://ifr.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    International Federation of Robotics ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>09. Industry 4.0 & Smart Manufacturing</h3>
+                <p>Discover connected manufacturing systems and intelligent industrial technologies.</p>
+                <ul>
+                    <li>Industry 4.0 Fundamentals</li>
+                    <li>Industrial Internet of Things (IIoT)</li>
+                    <li>Digital Twin Technology</li>
+                    <li>Predictive Maintenance</li>
+                    <li>Smart Factory Architecture</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.nist.gov/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore NIST ↗
+                </a>
+            </article>
+
+            <article class="topic-card">
+                <h3>10. Manufacturing Systems & Process Automation</h3>
+                <p>Understand automated production, material handling and manufacturing operations.</p>
+                <ul>
+                    <li>Conveyor and Sorting Systems</li>
+                    <li>Automated Storage and Retrieval Systems</li>
+                    <li>AGVs and Autonomous Mobile Robots</li>
+                    <li>CNC and Flexible Manufacturing</li>
+                    <li>Production Monitoring and Optimization</li>
+                </ul>
+                <a class="resource-link"
+                   href="https://www.nist.gov/programs-projects/smart-manufacturing"
+                   target="_blank" rel="noopener noreferrer">
+                    Smart Manufacturing Resources ↗
+                </a>
+            </article>
+
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+
+        <section class="roadmap">
+
+            <h2 class="section-heading">
+                Recommended <span>Learning Roadmap</span>
+            </h2>
+
+            <ol>
+                <li>Understand electrical control systems and automation fundamentals.</li>
+                <li>Learn PLC architecture, ladder logic, timers and counters.</li>
+                <li>Explore SCADA, HMI and industrial process monitoring.</li>
+                <li>Study VFDs, motor control and industrial instrumentation.</li>
+                <li>Learn industrial communication protocols and networking.</li>
+                <li>Explore industrial robotics, IIoT and Industry 4.0.</li>
+                <li>Build practical automation projects and document your work.</li>
+            </ol>
+
+        </section>
+
+        <footer>
+            Learn · Build · Innovate
+        </footer>
+
+    </main>
+
+</body>
+</html>
