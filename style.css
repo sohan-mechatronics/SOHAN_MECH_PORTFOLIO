@@ -1382,9 +1382,17 @@ body[data-theme="purple"] {
     font-size: 10px;
     vertical-align: middle;
     white-space: nowrap;
+    color: #8cffb5;
+    border-color: rgba(102, 255, 122, 0.4);
+    background: rgba(102, 255, 122, 0.08);
+    animation: internshipFloat 2.5s ease-in-out infinite;
 }
 
-.eyebrow .status-dot {
-    width: 7px;
-    height: 7px;
+@keyframes internshipFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
 }
