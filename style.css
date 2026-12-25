@@ -1396,3 +1396,14 @@ body[data-theme="purple"] {
         transform: translateY(-3px);
     }
 }
+.eyebrow .status-dot {
+    display: inline-block;
+    flex: 0 0 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #66ff7a;
+    margin-right: 7px;
+    box-shadow: 0 0 10px #66ff7a;
+    animation: internshipPulse 1.5s infinite;
+}
