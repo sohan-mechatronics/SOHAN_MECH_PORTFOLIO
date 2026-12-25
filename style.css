@@ -295,6 +295,26 @@
     position: relative;
     z-index: 1;
 }
+/* GLASSMORPHISM EFFECT - LINKEDIN WORKSPACE IMAGE */
+.hero-visual {
+    padding: 12px;
+    border: 1px solid rgba(0, 217, 255, 0.35);
+    border-radius: 28px;
+    background: rgba(10, 25, 45, 0.28);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow:
+        0 0 18px rgba(0, 217, 255, 0.12),
+        0 0 35px rgba(0, 217, 255, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hero-visual:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 0 22px rgba(0, 217, 255, 0.25),
+        0 0 45px rgba(0, 217, 255, 0.15);
+}
 
  .visual-label {
      position: absolute;
@@ -1406,4 +1426,43 @@ body[data-theme="purple"] {
     margin-right: 7px;
     box-shadow: 0 0 10px #66ff7a;
     animation: internshipPulse 1.5s infinite;
+}
+/* FLOATING SOCIAL BADGES */
+
+.hero-visual {
+    position: relative;
+}
+
+.floating-social-badges {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 9px;
+    z-index: 5;
+}
+
+.social-badge {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 217, 255, 0.45);
+    border-radius: 12px;
+    background: rgba(8, 20, 38, 0.82);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 12px rgba(0, 217, 255, 0.15);
+    transition: 0.3s ease;
+}
+
+.social-badge:hover {
+    transform: translateY(-5px);
+    border-color: #00d9ff;
+    color: #00d9ff;
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.4);
 }
