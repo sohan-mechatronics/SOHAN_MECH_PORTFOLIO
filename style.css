@@ -1593,3 +1593,11 @@ body[data-theme="purple"] {
         animation: none;
     }
 }
+/* MULTIDISCIPLINARY ENGINEERING HIGHLIGHT */
+
+.hero-stats .multidisciplinary {
+    display: block;
+    color: #22d3ee;
+    font-weight: 600;
+    margin-top: 3px;
+}
