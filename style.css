@@ -1493,7 +1493,8 @@ body[data-theme="purple"] {
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
-.hero-stats > div:hover {
+.hero-stats > div:hover,
+.hero-stats > div:last-child:hover {
     transform: translateY(-4px);
     border-color: #4ade80;
 }
