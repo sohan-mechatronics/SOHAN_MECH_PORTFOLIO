@@ -1601,3 +1601,6 @@ body[data-theme="purple"] {
     font-weight: 600;
     margin-top: 3px;
 }
+.hero-stats > div:last-child > b {
+    color: #22d3ee;
+}
